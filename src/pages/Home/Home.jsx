@@ -2,67 +2,226 @@ import { Link } from "react-router-dom";
 
 const Home = () => {
   return (
-    <div style={{ fontFamily: "'Crimson Pro', Georgia, serif", background: "#0a0a0f", color: "#e8e0d0", minHeight: "100vh" }}>
-      
-      {/* Hero */}
-      <section style={{ position: "relative", minHeight: "85vh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", textAlign: "center", padding: "5rem 2rem 4rem", overflow: "hidden" }}>
-        
-        {/* Film şeridi - üst */}
-        <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: "18px", background: "repeating-linear-gradient(90deg, #1a1a1a 0px, #1a1a1a 20px, #b8902a 20px, #b8902a 36px, #1a1a1a 36px, #1a1a1a 56px)", opacity: 0.5 }} />
-        
-        <p style={{ fontFamily: "'Bebas Neue', sans-serif", letterSpacing: "0.35em", fontSize: "13px", color: "#b8902a", marginBottom: "1.2rem" }}>
-          — Sinema Arşivi —
-        </p>
+    <div
+      className="bg-dark text-light"
+      style={{
+        fontFamily: "'Crimson Pro', Georgia, serif",
+        minHeight: "100vh",
+        background: "#0a0a0f",
+      }}
+    >
+      {/* HERO */}
+      <section
+        className="position-relative d-flex flex-column justify-content-center align-items-center text-center overflow-hidden"
+        style={{ minHeight: "90vh", padding: "5rem 1rem" }}
+      >
+        {/* üst film şeridi */}
+        <div
+          className="position-absolute top-0 start-0 w-100"
+          style={{
+            height: "18px",
+            background:
+              "repeating-linear-gradient(90deg, #1a1a1a 0px, #1a1a1a 20px, #b8902a 20px, #b8902a 36px, #1a1a1a 36px, #1a1a1a 56px)",
+            opacity: 0.5,
+          }}
+        />
 
-        <h1 style={{ fontFamily: "'Bebas Neue', sans-serif", fontSize: "clamp(56px, 10vw, 96px)", letterSpacing: "0.04em", lineHeight: 0.95, color: "#f0e8d8", marginBottom: "1.4rem" }}>
-          Full Film<br />
-          <span style={{ color: "#b8902a" }}>İzle</span>
-        </h1>
+        <div className="container">
+          <p
+            className="mb-3 text-uppercase"
+            style={{
+              fontFamily: "'Bebas Neue', sans-serif",
+              letterSpacing: "0.35em",
+              fontSize: "13px",
+              color: "#b8902a",
+            }}
+          >
+            — Sinema Arşivi —
+          </p>
 
-        <p style={{ fontSize: "19px", fontWeight: 300, fontStyle: "italic", color: "#a09080", maxWidth: "480px", lineHeight: 1.6, marginBottom: "2.5rem" }}>
-          Klasiklerden günümüze, tarihin en iyi filmlerini keşfedin.
-        </p>
+          <h1
+            className="fw-bold mb-4"
+            style={{
+              fontFamily: "'Bebas Neue', sans-serif",
+              fontSize: "clamp(60px, 10vw, 110px)",
+              letterSpacing: "0.04em",
+              lineHeight: 0.95,
+              color: "#f0e8d8",
+            }}
+          >
+            Full Film <br />
+            <span style={{ color: "#b8902a" }}>İzle</span>
+          </h1>
 
-        <div style={{ display: "flex", gap: "16px", flexWrap: "wrap", justifyContent: "center" }}>
-          <Link to="/movies" style={{ background: "#b8902a", color: "#0a0a0f", padding: "13px 36px", fontFamily: "'Bebas Neue', sans-serif", fontSize: "17px", letterSpacing: "0.15em", textDecoration: "none", display: "inline-block" }}>
-            Tüm Filmler
-          </Link>
-          <Link to="/watchlist" style={{ background: "transparent", color: "#e8e0d0", border: "1px solid rgba(232,224,208,0.35)", padding: "13px 36px", fontFamily: "'Bebas Neue', sans-serif", fontSize: "17px", letterSpacing: "0.15em", textDecoration: "none", display: "inline-block" }}>
-            Watchlist
-          </Link>
+          <p
+            className="mx-auto mb-5"
+            style={{
+              maxWidth: "600px",
+              fontSize: "20px",
+              color: "#b8b0a0",
+              lineHeight: 1.8,
+              fontStyle: "italic",
+            }}
+          >
+            Klasiklerden günümüze, tarihin en iyi filmlerini keşfedin.
+          </p>
+
+          <div className="d-flex flex-wrap justify-content-center gap-3">
+            <Link
+              to="/movies"
+              className="btn px-4 py-3"
+              style={{
+                background: "#b8902a",
+                color: "#0a0a0f",
+                borderRadius: "0",
+                fontFamily: "'Bebas Neue', sans-serif",
+                letterSpacing: "0.12em",
+                fontSize: "18px",
+              }}
+            >
+              Tüm Filmler
+            </Link>
+
+            <Link
+              to="/watchlist"
+              className="btn btn-outline-light px-4 py-3"
+              style={{
+                borderRadius: "0",
+                fontFamily: "'Bebas Neue', sans-serif",
+                letterSpacing: "0.12em",
+                fontSize: "18px",
+              }}
+            >
+              Watchlist
+            </Link>
+          </div>
         </div>
 
-        {/* Film şeridi - alt */}
-        <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, height: "18px", background: "repeating-linear-gradient(90deg, #1a1a1a 0px, #1a1a1a 20px, #b8902a 20px, #b8902a 36px, #1a1a1a 36px, #1a1a1a 56px)", opacity: 0.5 }} />
+        {/* alt film şeridi */}
+        <div
+          className="position-absolute bottom-0 start-0 w-100"
+          style={{
+            height: "18px",
+            background:
+              "repeating-linear-gradient(90deg, #1a1a1a 0px, #1a1a1a 20px, #b8902a 20px, #b8902a 36px, #1a1a1a 36px, #1a1a1a 56px)",
+            opacity: 0.5,
+          }}
+        />
       </section>
 
-      {/* Dönem Ayırıcı */}
-      <div style={{ display: "flex", alignItems: "center", gap: "16px", padding: "3rem 2rem 1.5rem", maxWidth: "700px", margin: "0 auto" }}>
-        <div style={{ flex: 1, height: "1px", background: "rgba(184,144,42,0.25)" }} />
-        <span style={{ fontFamily: "'Bebas Neue', sans-serif", letterSpacing: "0.25em", fontSize: "12px", color: "#b8902a", whiteSpace: "nowrap" }}>
-          Döneme Göre Keşfet
-        </span>
-        <div style={{ flex: 1, height: "1px", background: "rgba(184,144,42,0.25)" }} />
-      </div>
+      {/* Başlık */}
+      <div className="container py-5">
+        <div className="d-flex align-items-center gap-3 mb-5">
+          <div
+            className="flex-grow-1"
+            style={{
+              height: "1px",
+              background: "rgba(184,144,42,0.25)",
+            }}
+          />
 
-      {/* Era Kartları */}
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: "1px", background: "rgba(184,144,42,0.15)", maxWidth: "800px", margin: "0 auto 4rem" }}>
-        {[
-          { range: "1950-2000", label: "Altın Çağ & Yeni Hollywood", desc: "Sinema tarihinin en dönüştürücü yarı yüzyılından şaheserler." },
-          { range: "2000-2023", label: "Dijital Çağ & Bağımsız Film", desc: "Modern sinema dilini şekillendiren yapımlar ve yönetmenler." },
-        ].map(({ range, label, desc }) => (
-          <Link key={range} to={`/year/${range}`} style={{ background: "#111118", padding: "2.5rem 2rem", textDecoration: "none", display: "block", transition: "background 0.2s" }}
-            onMouseEnter={e => e.currentTarget.style.background = "#18181f"}
-            onMouseLeave={e => e.currentTarget.style.background = "#111118"}>
-            <div style={{ fontFamily: "'Bebas Neue', sans-serif", fontSize: "46px", color: "#b8902a", lineHeight: 1, marginBottom: "6px" }}>{range}</div>
-            <div style={{ fontSize: "13px", fontStyle: "italic", color: "#6a6060", marginBottom: "1rem" }}>{label}</div>
-            <div style={{ fontSize: "15px", color: "#a09080", lineHeight: 1.6, fontWeight: 300 }}>{desc}</div>
-            <div style={{ marginTop: "1.2rem", fontSize: "22px", color: "#b8902a" }}>→</div>
-          </Link>
-        ))}
-      </div>
+          <span
+            style={{
+              fontFamily: "'Bebas Neue', sans-serif",
+              letterSpacing: "0.25em",
+              fontSize: "14px",
+              color: "#b8902a",
+              whiteSpace: "nowrap",
+            }}
+          >
+            DÖNEME GÖRE KEŞFET
+          </span>
 
-  
+          <div
+            className="flex-grow-1"
+            style={{
+              height: "1px",
+              background: "rgba(184,144,42,0.25)",
+            }}
+          />
+        </div>
+
+        {/* ERA CARDS */}
+        <div className="row g-4 justify-content-center">
+          {[
+            {
+              range: "1950-2000",
+              label: "Altın Çağ & Yeni Hollywood",
+              desc: "Sinema tarihinin en dönüştürücü yarı yüzyılından şaheserler.",
+            },
+            {
+              range: "2000-2023",
+              label: "Dijital Çağ & Bağımsız Film",
+              desc: "Modern sinema dilini şekillendiren yapımlar ve yönetmenler.",
+            },
+          ].map(({ range, label, desc }) => (
+            <div className="col-md-6" key={range}>
+              <Link
+                to={`/year/${range}`}
+                className="text-decoration-none"
+              >
+                <div
+                  className="h-100 p-4 border"
+                  style={{
+                    background: "#111118",
+                    borderColor: "rgba(184,144,42,0.2)",
+                    transition: "0.3s",
+                  }}
+                  onMouseEnter={(e) => {
+                    e.currentTarget.style.background = "#18181f";
+                    e.currentTarget.style.transform = "translateY(-4px)";
+                  }}
+                  onMouseLeave={(e) => {
+                    e.currentTarget.style.background = "#111118";
+                    e.currentTarget.style.transform = "translateY(0px)";
+                  }}
+                >
+                  <h2
+                    style={{
+                      fontFamily: "'Bebas Neue', sans-serif",
+                      fontSize: "52px",
+                      color: "#b8902a",
+                      lineHeight: 1,
+                    }}
+                  >
+                    {range}
+                  </h2>
+
+                  <p
+                    className="mb-3"
+                    style={{
+                      color: "#8b7f7f",
+                      fontStyle: "italic",
+                    }}
+                  >
+                    {label}
+                  </p>
+
+                  <p
+                    style={{
+                      color: "#b8b0a0",
+                      lineHeight: 1.7,
+                      fontSize: "15px",
+                    }}
+                  >
+                    {desc}
+                  </p>
+
+                  <div
+                    className="mt-4"
+                    style={{
+                      fontSize: "24px",
+                      color: "#b8902a",
+                    }}
+                  >
+                    →
+                  </div>
+                </div>
+              </Link>
+            </div>
+          ))}
+        </div>
+      </div>
     </div>
   );
 };
